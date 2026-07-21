@@ -2,6 +2,9 @@ const preset = require('./vendor/filament/filament/tailwind.config.preset')
 
 module.exports = {
     presets: [preset],
+    corePlugins: {
+        preflight: false,
+    },
     content: [
         './app/Filament/**/*.php',
         './resources/views/**/*.blade.php',
